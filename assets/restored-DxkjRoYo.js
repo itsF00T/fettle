@@ -1,0 +1,1 @@
+var e=`fettle.restored`;function t(t){try{sessionStorage.setItem(e,t)}catch{}window.location.assign(`/fettle/`)}function n(){try{let t=sessionStorage.getItem(e);return sessionStorage.removeItem(e),t}catch{return null}}export{n,t};

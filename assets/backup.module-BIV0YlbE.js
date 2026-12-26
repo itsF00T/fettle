@@ -1,0 +1,1 @@
+var e={offer:`_offer_10z36_1`,title:`_title_10z36_3`,row:`_row_10z36_4`,small:`_small_10z36_5`,list:`_list_10z36_6`,path:`_path_10z36_10`};export{e as t};

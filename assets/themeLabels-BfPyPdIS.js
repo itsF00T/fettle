@@ -1,0 +1,1 @@
+var e={sky:`Follows the day`,system:`Match device`,day:`Day sky`,dusk:`Night sky`,sanctuary:`Soft Sanctuary`,paper:`Paper`,mist:`Mist`,night:`Night`,contrast:`High contrast`};export{e as t};

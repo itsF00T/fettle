@@ -1,0 +1,1 @@
+var e=`/fettle/`.replace(/\/$/,``),t=()=>e&&location.pathname.startsWith(`${e}/`)?location.pathname.slice(e.length):location.pathname,n=e!==``,r=t=>e+t;export{r as n,t as r,n as t};
