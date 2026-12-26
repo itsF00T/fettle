@@ -1,0 +1,1 @@
+import{Ct as e,I as t,_t as n}from"./index-CJVFuUxZ.js";import{o as r}from"./auto-DoNySOvd.js";import{n as i}from"./restored-DxkjRoYo.js";var a=e(n(),1);function o(){return a.useEffect(()=>{let e=i();return e&&t(e),r()},[]),null}export{o as CopyRunner};
