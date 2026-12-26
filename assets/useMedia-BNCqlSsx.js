@@ -1,0 +1,1 @@
+import{Tt as e,yt as t}from"./index-D7zzRgwz.js";var n=e(t(),1);function r(e){return n.useSyncExternalStore(t=>{let n=window.matchMedia?.(e);return n?.addEventListener(`change`,t),()=>n?.removeEventListener(`change`,t)},()=>window.matchMedia?.(e).matches===!0,()=>!1)}export{r as t};
