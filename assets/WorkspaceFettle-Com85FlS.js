@@ -1,0 +1,1 @@
+import{t as e}from"./Fettle-5ahQZWVl.js";import{n as t}from"./events-DmZ3KqP4.js";import{vt as n}from"./index-BvfdgbxC.js";var r=n();function i({base:n,size:i=124,greet:a=!1}){let o=t(n,{greet:a});return r.jsx(e,{state:o,size:i})}export{i as WorkspaceFettle};
