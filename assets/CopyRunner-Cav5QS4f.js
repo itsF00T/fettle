@@ -1,0 +1,1 @@
+import{o as e}from"./rolldown-runtime-DUjHZjTj.js";import{L as t,bt as n}from"./index-BECe_v6M.js";import{o as r}from"./auto-BKoDUXiS.js";import{n as i}from"./restored-DxkjRoYo.js";var a=e(n(),1);function o(){return a.useEffect(()=>{let e=i();return e&&t(e),r()},[]),null}export{o as CopyRunner};

@@ -1,0 +1,1 @@
+import{x as e}from"./index-BECe_v6M.js";function t(e){return t=>{let n=(e?Math[e]:Math.trunc)(t);return n===0?0:n}}function n(t,n){return+e(t)-e(n)}export{t as n,n as t};
