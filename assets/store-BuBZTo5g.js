@@ -1,0 +1,1 @@
+import{B as e,ot as t,st as n}from"./index-PlrYi9S8.js";import{r}from"./tips-BVORY8hO.js";var i=`tips.prefs`;function a(){return e(async()=>r((await n().settings.get(i))?.value),[])}async function o(e){let a=r((await n().settings.get(i))?.value);await t(i,e(a))}export{a as n,o as t};

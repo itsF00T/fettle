@@ -1,0 +1,1 @@
+var e=`/fettle/assets/reader/pdf.worker-B5Yc7dP4.js`,t=`/fettle/assets/reader/jbig2_nowasm_fallback.js`;export{e as n,t};
